@@ -4,91 +4,6 @@
   <meta charset="UTF-8">
   <title>Snoopy Sweet Snacks</title>
   <link rel="stylesheet" href="style.css">
-  <style>
-    /* ---------- Estilos generales ---------- */
-    body, html {
-      margin: 0;
-      padding: 0;
-      overflow: hidden;
-      font-family: sans-serif;
-      background: #87ceeb; /* cielo azul */
-    }
-
-    #game {
-      position: relative;
-      width: 100vw;
-      height: 100vh;
-    }
-
-    #score {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      font-size: 24px;
-      color: #fff;
-      z-index: 10;
-      text-shadow: 1px 1px 2px #000;
-    }
-
-    #player {
-      position: absolute;
-      bottom: 20px;
-      width: 80px;
-      z-index: 5;
-      user-select: none;
-      pointer-events: none;
-    }
-
-    .fruit {
-      position: absolute;
-      width: 40px;
-      z-index: 3;
-      user-select: none;
-      pointer-events: none;
-    }
-
-    /* Fondo decorativo */
-    #tree {
-      position: absolute;
-      bottom: 0;
-      left: 50px;
-      width: 150px;
-      z-index: 1;
-    }
-
-    #house {
-      position: absolute;
-      bottom: 0;
-      right: 50px;
-      width: 200px;
-      z-index: 1;
-    }
-
-    #sun {
-      position: absolute;
-      top: 20px;
-      right: 20px;
-      width: 100px;
-      z-index: 0;
-    }
-
-    /* ---------- Pantalla de victoria ---------- */
-    #winScreen {
-      display: none;
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      background: rgba(255, 255, 255, 0.9);
-      padding: 40px 60px;
-      border-radius: 20px;
-      text-align: center;
-      font-size: 32px;
-      color: #ff1493;
-      z-index: 20;
-      box-shadow: 0 0 20px rgba(0,0,0,0.3);
-    }
-  </style>
 </head>
 <body>
 
@@ -103,15 +18,23 @@
   <!-- Jugador -->
   <img src="Img/snoopy_s_sister__belle_png_by_alexatherockstar64_dhnc298-pre-removebg-preview.png" id="player">
 
-  <!-- Manzana plantilla -->
+  <!-- Manzanas -->
   <img src="Img/cartoon-apple-icon-png-removebg-preview.png" class="fruit" style="display:none;">
 </div>
 
+<!-- Botones flotantes -->
+<button id="leftBtn" class="controlBtn">⬅️</button>
+<button id="rightBtn" class="controlBtn">➡️</button>
+
+<!-- Pantalla de victoria -->
 <div id="winScreen">
   <h1>💖 GANOO MI PRINCESA 💖</h1>
-  <p id="mensaje">ganaste tu, la que tiene los ojos mas lindo del mundo, gano esa niña que amo tanto, ganaste amor, pero yo gane la vida contigo sos alguien bella y hermosa, felicidades por toodo amor, te amo tanto corazon sos alguirn increible sos guapa bella y hermosa toda una niña marravillosa</p>
+  <p id="mensaje">
+    Ganaste tú, la que tiene los ojos más lindos del mundo. Ganó esa niña que amo tanto, ganaste amor, pero yo gané la vida contigo. Sos alguien bella y hermosa, felicidades por todo amor, te amo tanto corazón, sos alguien increíble, sos guapa, bella y hermosa, toda una niña maravillosa.
+  </p>
 </div>
 
 <script src="script.js"></script>
 </body>
 </html>
+
